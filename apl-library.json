@@ -1,0 +1,20 @@
+{
+  "name": "dbt_to_cypher",
+  "package": "dbt-to-cypher",
+  "version": "1.0.0",
+  "title": "مكتبة dbt_to_cypher — مكتبة dbt_to_cypher للغة APL للغة APL",
+  "description": "مكتبة dbt_to_cypher للغة APL. كلمات عربية للغة APL تلف حزمة dbt_to_cypher.",
+  "entry": "dbt_to_cypher_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "dbt-to-cypher"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "dbt_to_cypher"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-dbt_to_cypher"
+}
